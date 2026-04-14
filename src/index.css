@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {}
+
+html { @apply h-full; }
+body {
+  @apply flex flex-col min-h-screen h-full;
+  background: linear-gradient(135deg, #1a0533 0%, #0d1b4b 50%, #0a2a1a 100%);
+  background-attachment: fixed;
+  font-family: 'Georgia', serif;
+}
+#root { @apply flex flex-col min-h-screen h-full; }
+header { @apply font-bold; }
+main { @apply flex-1 min-h-0 overflow-y-auto; }
+footer { @apply font-bold; }
+
+@keyframes holo {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.card-holo {
+  background: linear-gradient(
+    125deg,
+    rgba(255,255,255,0) 0%,
+    rgba(255,200,100,0.08) 20%,
+    rgba(100,200,255,0.08) 40%,
+    rgba(200,100,255,0.08) 60%,
+    rgba(100,255,150,0.08) 80%,
+    rgba(255,255,255,0) 100%
+  );
+  background-size: 200% 200%;
+  animation: holo 4s ease infinite;
+}
+
+.card-holo:hover {
+  background: linear-gradient(
+    125deg,
+    rgba(255,255,255,0) 0%,
+    rgba(255,200,100,0.18) 20%,
+    rgba(100,200,255,0.18) 40%,
+    rgba(200,100,255,0.18) 60%,
+    rgba(100,255,150,0.18) 80%,
+    rgba(255,255,255,0) 100%
+  );
+  background-size: 200% 200%;
+  animation: holo 1.5s ease infinite;
+}
